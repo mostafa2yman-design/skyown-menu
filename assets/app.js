@@ -64,7 +64,7 @@
   document.getElementById('root').innerHTML =
     '<div class="sky-menu">' +
       '<header class="sky-head">' +
-        '<div class="sky-brand"><img src="' + PHOTO_DIR + 'brand.png" alt="SKYOWN"></div>' +
+        '<div class="sky-brand"><img src="' + photo('brand') + '" alt="SKYOWN"></div>' +
         '<p>' + esc(data.brand.tagline_ar) + '</p>' +
         '<nav class="sky-chips" aria-label="أقسام المنيو">' + chips + '</nav>' +
       '</header>' +
